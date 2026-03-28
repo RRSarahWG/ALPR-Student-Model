@@ -1,0 +1,10 @@
+# Student model configuration (lightweight)
+model_name: yolov8n
+imgsz: 640
+batch: 4
+epochs: 25
+task: detect
+device: cpu
+patience: 10
+save: true
+verbose: true

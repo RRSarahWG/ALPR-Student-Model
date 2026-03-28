@@ -1,0 +1,14 @@
+# Ignore the massive dataset folders
+CCPD2019/
+ccpd_dataset/
+*.tar.xz
+
+# Ignore large model files
+*.pt
+*.tflite
+runs/
+
+# Ignore system/environment files
+__pycache__/
+.venv/
+.ipynb_checkpoints/

@@ -1,0 +1,10 @@
+# Teacher model configuration (larger)
+model_name: yolov8m
+imgsz: 640
+batch: 8
+epochs: 50
+task: detect
+device: cpu
+patience: 15
+save: true
+verbose: true
